@@ -16,7 +16,7 @@ public:
 	ARandomizedControlBox();
 	void Move();
 	void Turn();
-	//void 이벤트 함수();
+	//void EventTrigger();
 
 protected:
 	// Called when the game starts or when spawned
