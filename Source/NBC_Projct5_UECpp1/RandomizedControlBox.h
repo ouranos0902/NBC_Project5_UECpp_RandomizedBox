@@ -17,6 +17,7 @@ public:
 	void Move();
 	void Turn();
 	//void EventTrigger();
+    //float Distance();
 
 protected:
 	// Called when the game starts or when spawned
