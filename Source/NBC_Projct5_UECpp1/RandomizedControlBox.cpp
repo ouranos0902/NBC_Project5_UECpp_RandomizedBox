@@ -13,10 +13,10 @@ ARandomizedControlBox::ARandomizedControlBox()
 
 }
 
-/*void ¾×ÅÍÀÌ¸§::ÀÌº¥Æ® ÇÔ¼ö
+/*void ì•¡í„°ì´ë¦„::ì´ë²¤íŠ¸ í•¨ìˆ˜
 void ARandomizedControlBox::EventTrigger(){
- int32 RandomValueÀÌº¥Æ® È®·ü (FMath::RandRange(0,1));
- if(RandomValueÀÌº¥Æ® È®·ü == 1)
+ int32 RandomValueì´ë²¤íŠ¸ í™•ë¥  (FMath::RandRange(0,1));
+ if(RandomValueì´ë²¤íŠ¸ í™•ë¥  == 1)
  {
  eventCount++
  UE_LOG(LogTemp, Log, Text("Event Triggered");
@@ -39,17 +39,17 @@ void ARandomizedControlBox::BeginPlay()
 	SetActorLocation(FVector(0, 50, 0));
 	SetActorRotation(FRotator(0.f, 0.f, 0.f));
 
-	for (int i = 0; i <10; i++) //10¹ø
+	for (int i = 0; i <10; i++) //10ë²ˆ
 	{
 		Move();
 		Turn();
 	}
 
-	//µµÀü ÃÑ ÀÌµ¿°Å¸® Ãâ·Â
+	//ë„ì „ ì´ ì´ë™ê±°ë¦¬ ì¶œë ¥
 	/*if (GEngine)
 	{
-		GEngine->AddOnScreenDebugMessage(-1, 5.0f, FColor::Green, FString::Printf(TEXT("Total Distance : %s"), ÃÑÀÌµ¿°Å¸®totalDistance()));
-		GEngine->AddOnScreenDebugMessage(-1, 5.0f, FColor::White, FString::Printf(TEXT("Total Event Times : %s"), ÀÌº¥Æ®È½¼öevenCount()));
+		GEngine->AddOnScreenDebugMessage(-1, 5.0f, FColor::Green, FString::Printf(TEXT("Total Distance : %s"), ì´ì´ë™ê±°ë¦¬totalDistance()));
+		GEngine->AddOnScreenDebugMessage(-1, 5.0f, FColor::White, FString::Printf(TEXT("Total Event Times : %s"), ì´ë²¤íŠ¸íšŸìˆ˜evenCount()));
 		
 	}
 	*/
@@ -69,7 +69,7 @@ void ARandomizedControlBox::Move()
 
 	SetActorLocation(NewLocation);
 
-	//ÃÑ ÀÌµ¿°Å¸®
+	//ì´ ì´ë™ê±°ë¦¬
 	//totalDiatance+= NewLocation?
 	//
 	
@@ -79,6 +79,8 @@ void ARandomizedControlBox::Move()
 		GEngine->AddOnScreenDebugMessage(-1, 5.0f, FColor::Blue, FString::Printf(TEXT("Location : %s"), *ActorLocation.ToString()));
 
 	}
+
+	//EventTrigger()
 }
 
 void ARandomizedControlBox::Turn()
