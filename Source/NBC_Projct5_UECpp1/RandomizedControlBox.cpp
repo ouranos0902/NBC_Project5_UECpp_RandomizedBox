@@ -69,11 +69,18 @@ void ARandomizedControlBox::Move()
 
 	SetActorLocation(NewLocation);
 
-	//총 이동거리
-	//totalDiatance+= NewLocation?
-	//
+	/*총 이동거리
 	
+	float Distance(FVector first, Fvector second) 처음과 끝 좌표의 직선거리? for문이 반복하니까 계속 누적?
+	{
+	float dx = first.X -secondX;
+	float dy = first.Y -secondY;
 
+    float totalDistance = FMath::Sqrt(dx*dx + dy*dy);
+	
+	return totlaDistance;
+	
+    */
 	if (GEngine)
 	{
 		GEngine->AddOnScreenDebugMessage(-1, 5.0f, FColor::Blue, FString::Printf(TEXT("Location : %s"), *ActorLocation.ToString()));
